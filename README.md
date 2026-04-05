@@ -1,5 +1,3 @@
-# sales-analysis-portfolio1
-
 # sales-analysis-portfolio
 
 ## 📊 プロジェクト概要
